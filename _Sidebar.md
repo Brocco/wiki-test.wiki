@@ -1,2 +1,2 @@
-* [Start Here](home)
-* [Page 2](page2)
+[Start Here](home)
+[Page 2](page2)
