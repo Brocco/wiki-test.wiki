@@ -1,4 +1,7 @@
-<details><summary>stuff with *mark* **down**</summary><p>
+<details>
+<summary>stuff with *mark* **down**</summary>
+before p tag
+<p>
 
 ## _formatted_ **heading** with [a](link)
 
