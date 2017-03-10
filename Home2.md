@@ -1,13 +1,20 @@
+## Options
 <details>
-<summary>stuff with *mark* **down**</summary>
-before p tag
-<p>
+  <summary>aot</summary>
+  <p>
+    `--aot`
+  </p>
+  <p>
+    Build using Ahead of Time compilation.
+  </p>
+</details>
 
-## _formatted_ **heading** with [a](link)
-
----
-{{standard 3-backtick code block omitted from here due to escaping issues}}
----
-
-Collapsible until here.
-</p></details>
+<details>
+  <summary>app</summary>
+  <p>
+    `--app` (alias: `-a`)
+  </p>
+  <p>
+    Specifies app name or index to use.
+  </p>
+</details>
