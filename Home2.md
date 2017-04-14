@@ -2,7 +2,7 @@
 <details>
   <summary>aot</summary>
   <p>
-    <code>--aot</code> default: false
+    <code>--aot</code> <em>default: false</em>
   </p>
   <p>
     Build using Ahead of Time compilation.
